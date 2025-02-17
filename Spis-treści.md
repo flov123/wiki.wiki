@@ -1,1 +1,1 @@
-Spis treści
+[JavaDoc](https://github.com/flov123/wiki/wiki/JavaDoc)
