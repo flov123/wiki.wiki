@@ -1,2 +1,0 @@
-[JavaDoc](https://github.com/flov123/wiki/wiki/JavaDoc)
-[PyDoc](https://github.com/flov123/wiki/wiki/PyDoc)
