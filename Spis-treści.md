@@ -2,4 +2,4 @@
 2. [PyDoc](https://github.com/flov123/wiki/wiki/PyDoc)
 3. [Sphinx](https://github.com/flov123/wiki/wiki/Sphinx)
 4. [phpDocumentator](https://github.com/flov123/wiki/wiki/phpDocumentator)
-5.[Autor](https://github.com/flov123/wiki/wiki/Autor)
+5. [Autor](https://github.com/flov123/wiki/wiki/Autor)
