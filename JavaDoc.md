@@ -1,13 +1,13 @@
 # Narzędzie JavaDoc
 
-**Link:** [JavaDoc Documentation](https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm)
+Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
+## Instalacja
 
----
+To narzędzie jest dostarczane wraz z JDK przez firmę Oracle
+## Użycie
 
-### 🛠 Instalacja  
-`To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle.`
+`javadoc [packages|source-files] [options][@files]`
 
----
+`javadoc MojaKlasa.java`
 
-### 📌 Użycie  
-
+`javadoc *.java`
