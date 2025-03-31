@@ -3,7 +3,7 @@
 Link: https://docs.python.org/3/library/pydoc.html
 ## Instalacja
 
-To narzędzie jest dostępne jako moduł ~~do instalacji z managera pakietów~~ `~~pip~~` dołączony do Interpretera przez twórców Python'a
+To narzędzie jest dostępne jako moduł ~~do instalacji z managera pakietów~~ ~~`pip`~~ dołączony do Interpretera przez twórców Python'a
 
 pip install pydoc
 
