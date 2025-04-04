@@ -22,3 +22,6 @@ To narzędzie jest dostępne jako moduł ~~do instalacji z managera pakietów~~ 
  `python3 -m pydoc -w MojaKlasa`
 
  `python3 -m pydoc -w MojModul/MojaKlasa`
+
+## wynik
+![image](https://github.com/user-attachments/assets/3c2d229f-2945-4565-a421-f2db023baeb8)
