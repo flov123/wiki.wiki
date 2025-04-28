@@ -1,5 +1,4 @@
-Tomasz Dziedzic
-
+Łukasz Grabski
 
 *link: [rtd](https://zse-4tpwk-rtd1.readthedocs.io/en/latest/)
 
